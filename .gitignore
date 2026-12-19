@@ -1,0 +1,15 @@
+# إعدادات محلية وأسرار
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+# مخرجات وتبعيات
+**/node_modules/
+**/dist/
+backups/
+**/backups/
+*.whl
+.DS_Store
+npm-debug.log*

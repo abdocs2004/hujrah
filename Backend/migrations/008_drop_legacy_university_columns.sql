@@ -1,0 +1,2 @@
+-- Legacy university columns are removed by migration 015 after all
+-- compatibility migrations have completed.

@@ -1,0 +1,19 @@
+{
+  "watch": [
+    "src",
+    "migrations"
+  ],
+  "ignore": [
+    "backups/**",
+    "scripts/**",
+    "logs/**",
+    "docs/**",
+    "**/*.sql",
+    "**/*.md",
+    "**/*.test.*",
+    "**/*.spec.*",
+    "**/test-*.js",
+    "**/*-test.js"
+  ],
+  "ext": "js,mjs,cjs,json"
+}
